@@ -1,7 +1,7 @@
 'use strict';
-const scope=new URL(self.registration.scope); const CACHE='menyouk-'+scope.pathname+'-v2';
+const scope=new URL(self.registration.scope); const CACHE='menyouk-'+scope.pathname+'-glass-v1';
 const url=(p)=>new URL(p,scope).href;
-const shell=['./','menu.html','style.css','wedding-collection.css','menyouk-skin.css','app.js','vendor/qrcode.js','fonts/aref-ruqaa-arabic-700-normal.woff2','fonts/aref-ruqaa-latin-700-normal.woff2','fonts/baloo-bhaijaan-2-arabic-800-normal.woff2','fonts/baloo-bhaijaan-2-latin-800-normal.woff2','fonts/tajawal-arabic-400-normal.woff2','fonts/tajawal-arabic-700-normal.woff2','fonts/tajawal-latin-400-normal.woff2','fonts/tajawal-latin-700-normal.woff2','art/menu-cover.svg','art/icon192.png','art/icon512.png','app.webmanifest'];
+const shell=['./','menu.html','style.css','glass.css','studio-v2.js','vendor/qrcode.js','fonts/aref-ruqaa-arabic-700-normal.woff2','fonts/aref-ruqaa-latin-700-normal.woff2','fonts/baloo-bhaijaan-2-arabic-800-normal.woff2','fonts/baloo-bhaijaan-2-latin-800-normal.woff2','fonts/tajawal-arabic-400-normal.woff2','fonts/tajawal-arabic-700-normal.woff2','fonts/tajawal-latin-400-normal.woff2','fonts/tajawal-latin-700-normal.woff2','art/menu-cover.svg','art/icon192.png','art/icon512.png','app.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(shell.map(url))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('menyouk-'+scope.pathname+'-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 function menuData(p){return /^menus\/[a-z0-9][a-z0-9-]{0,47}\.json$/.test(p);}
