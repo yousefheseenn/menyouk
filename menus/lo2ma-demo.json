@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "slug": "lo2ma-demo",
+  "nameAr": "لقمة",
+  "nameEn": "Lo2ma",
+  "introAr": "أكل مصري في ٦ أكتوبر",
+  "introEn": "Egyptian food in 6th of October City",
+  "color": "#a84826",
+  "logo": "",
+  "demo": true,
+  "source": "https://lo2ma.restaurant/",
+  "asOf": "2026-12-17",
+  "sections": [
+    {
+      "ar": "وجبات الفراخ",
+      "en": "Chicken meals",
+      "items": [
+        {
+          "ar": "ربع صدور",
+          "en": "Quarter chicken breast",
+          "descAr": "أرز وسلطة",
+          "descEn": "Rice and salad",
+          "price": 160
+        },
+        {
+          "ar": "ربع صدور بالبامية",
+          "en": "Quarter chicken breast with okra",
+          "descAr": "قطعتان خبز وأرز وسلطة",
+          "descEn": "Two pieces of bread, rice and salad",
+          "price": 200
+        },
+        {
+          "ar": "ربع فرخة ورك",
+          "en": "Chicken leg quarter",
+          "descAr": "أرز وسلطة",
+          "descEn": "Rice and salad",
+          "price": 110
+        }
+      ]
+    },
+    {
+      "ar": "المشويات والميكس",
+      "en": "Grills and mixed meals",
+      "items": [
+        {
+          "ar": "وجبة شيش ٦ قطع",
+          "en": "Shish chicken meal, 6 pieces",
+          "descAr": "أرز وسلطة",
+          "descEn": "Rice and salad",
+          "price": 125
+        },
+        {
+          "ar": "وجبة كفتة",
+          "en": "Kofta meal",
+          "descAr": "أرز وسلطة",
+          "descEn": "Rice and salad",
+          "price": 120
+        },
+        {
+          "ar": "ميكس شيش وحواوشي",
+          "en": "Shish and hawawshi mix",
+          "descAr": "قطعتان شيش، حواوشي، أرز وسلطة",
+          "descEn": "Two pieces of shish, hawawshi, rice and salad",
+          "price": 110
+        }
+      ]
+    },
+    {
+      "ar": "المكرونة",
+      "en": "Pasta",
+      "items": [
+        {
+          "ar": "مكرونة بالكبدة",
+          "en": "Pasta with liver",
+          "descAr": "ريد صوص",
+          "descEn": "Red sauce",
+          "price": 95
+        },
+        {
+          "ar": "مكرونة بالسجق",
+          "en": "Pasta with sausage",
+          "descAr": "ريد صوص",
+          "descEn": "Red sauce",
+          "price": 100
+        },
+        {
+          "ar": "مكرونة بصدور مشوية",
+          "en": "Pasta with grilled chicken breast",
+          "descAr": "وايت صوص",
+          "descEn": "White sauce",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "ar": "الساندوتشات",
+      "en": "Sandwiches",
+      "items": [
+        {
+          "ar": "كبدة إسكندراني حار",
+          "en": "Spicy Alexandrian liver",
+          "descAr": "فينو أو بلدي",
+          "descEn": "Fino roll or baladi bread",
+          "price": 27
+        },
+        {
+          "ar": "سجق شرقي",
+          "en": "Egyptian sausage",
+          "descAr": "فينو أو بلدي",
+          "descEn": "Fino roll or baladi bread",
+          "price": 30
+        },
+        {
+          "ar": "حواوشي",
+          "en": "Hawawshi",
+          "descAr": "",
+          "descEn": "",
+          "price": 60
+        }
+      ]
+    }
+  ],
+  "hero": "art/menu-cover.svg"
+}
